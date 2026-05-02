@@ -1,0 +1,89 @@
+body{
+    font:Arial,sans-serif;
+    margin:0;
+    padding: 0;
+    width: 100%;
+}
+
+header{
+    margin:0;
+    padding: 0;
+    width: 100%;
+    height: 50px;
+    display:flex;
+    background-color: #00439c;
+    align-items: center;
+    justify-content:space-between;
+}
+.logo{
+    width: 25px;
+    height: 25px;
+    margin-left: 20px;
+    margin-right: 40px;
+}
+.navegador{
+    margin:0;
+    padding: 0;
+    display:flex;
+    justify-content: space-between;
+    color:white;
+    width:500px;
+}
+
+
+.iniciar-sesion{
+    padding: 5px 20px;
+    background-color: rgb(0, 132, 255);
+    color:white;
+    border: none;
+    justify-self: right;
+    border-radius: 50px;
+    margin-left:auto;
+    margin-right: 20px;
+
+}
+
+.contenerdorAssassin{
+    margin:0;
+    padding: 200px 50px;
+    background-image: url(banner_principal.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.assassinDescripcion{
+    color:white;    
+    width:450px;
+    height: fit-content;
+
+}
+
+.assassinDescripcion h1, h4,h2{
+    margin: 5px 0px;
+}
+
+.mas-info{
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    padding: 5px 20px;
+    border-radius: 5px;
+    border: none;
+}
+
+.contenedorJuegos{
+    display: flex;
+    margin: 50px 0px;
+    justify-content: center;
+    padding: 0;
+    flex:1;
+
+}
+
+.contenedorJuegos .juego{
+    width: 175px;
+    height: 100px;
+    margin-left: 50px;
+    border-radius: 5px;
+}
